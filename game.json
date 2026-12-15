@@ -1,0 +1,47 @@
+{
+  "name": "CFB",
+  "defaultStadium": "michigan-stadium",
+  "defaultKickoff": "15:30",
+  "stadiums": {
+    "michigan-stadium": {
+      "name": "Michigan Stadium",
+      "location": "Ann Arbor, Michigan",
+      "blenderFile": "Michigan Stadium - Flyover.blend",
+      "kickoffs": {
+        "12:00": "12:00 PM  •  Flyover",
+        "15:30": "3:30 PM  •  Flyover",
+        "19:30": "7:30 PM  •  Flyover"
+      },
+      "pregameCollection": "13  Flyover  |  ceremonial flight",
+      "field": {
+        "units": "meters",
+        "axes": {
+          "x": "east",
+          "y": "north",
+          "z": "up"
+        },
+        "midfield": [
+          0,
+          0,
+          0
+        ],
+        "sidelineX": [
+          -24.384,
+          24.384
+        ],
+        "goalLineY": [
+          -45.72,
+          45.72
+        ],
+        "endLineY": [
+          -54.864,
+          54.864
+        ],
+        "hashX": [
+          -6.096,
+          6.096
+        ]
+      }
+    }
+  }
+}

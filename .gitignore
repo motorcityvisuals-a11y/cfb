@@ -1,0 +1,23 @@
+# Local editing and Blender backup files
+.DS_Store
+__pycache__/
+*.py[cod]
+*.blend[0-9]*
+*.blend@
+.env
+.env.*
+
+# Earlier stadium milestones and their full-resolution renders
+/Michigan Stadium.blend
+/Michigan Stadium - Kickoff.blend
+/Renders/
+/Kickoff/
+/GameDay/Frames/
+/GameDay/Previews/*.mp4
+/GameDay/Previews/*.png
+
+# Working audio files are already packed into the master scene.
+/GameDay/Audio/
+
+# Local 40-second edit in progress, separate from the packaged flyover
+/Source/gameday.py
